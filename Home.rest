@@ -1,12 +1,38 @@
-===============
-Training Videos
-===============
+========
+Training
+========
 
 [[https://i.creativecommons.org/l/by-sa/4.0/88x31.png]]
-
 [[Creative Commons License|http://creativecommons.org/licenses/by-sa/4.0/]]
 
+Situation
+=========
 
-[[Ideas for Future Videos|VideoIdeas]]
-[[Video Production in Progress|Progress]]
-[[Published Videos|PublishedVideos]]
+Initial and Recurrent Training of Emergency Service & Disaster Relief Personnel (ES/DR)
+
+
+
+Current and Planned Objectives
+==============================
+
+Use modern audio/visual technology and distribution to create 1 min – 5 min lessons on various ES/DR tasks. For example entering a map waypoint in the Garmin G1000, or preparing a CAPF 104 for sortie briefing.
+
+Ideas for lessons may be proposed by anyone and then scheduled and assigned for writing of the script. Then a video or class room production (e.g. PowerPoint) will be produced and published to YouTube for open access.
+
+Productions must not contain classified or "For Official Use Only (FOUO)" information.
+
+
+Current and Planned Actions, Strategies, and Tactics
+====================================================
+
+
+
+Current Organization
+====================
+
+- MAJ Lance Finn Helsten, Project Lead
+- MAJ Kent Hopkins
+- LTC James Stewart
+- MAJ Karl Peterson
+- CAPT Paul Jensen
+
