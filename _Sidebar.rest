@@ -1,5 +1,5 @@
-[[Ideas for Future Videos|VideoIdeas]]
+[[Ideas for Future Lessons|LessonIdeas]]
 
-[[Video Production in Progress|Progress]]
+[[Lessons in Production|LessonProduction]]
 
-[[Published Videos|PublishedVideos]]
+[[Published Lessons|PublishedLessons]]
