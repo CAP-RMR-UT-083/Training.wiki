@@ -1,0 +1,11 @@
+**************************
+Ideas for Training Lessons
+**************************
+
+G1000
+=====
+
+ - G1000 Create map waypoint (MAPWPT)
+ - G1000 Expanding square search pattern on MAPWPT
+ - G1000 Parallel search pattern on MAPWPT
+ - G1000 FEMA photography box on MAPWPT
