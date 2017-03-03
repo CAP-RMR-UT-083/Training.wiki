@@ -1,5 +1,7 @@
-[[Ideas for Future Lessons|LessonIdeas]]
+[[Home]]
 
-[[Lessons in Production|LessonProduction]]
+[[Ideas for Training Lessons]]
 
-[[Published Lessons|PublishedLessons]]
+[[Lessons in Production]]
+
+[[Published Lessons]]
